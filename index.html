@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Calendar · January 2027</title>
+    <meta
+      name="description"
+      content="January 2027 school calendar for Overland Trail Middle, Overland Trail Elementary, and Nativity Parish School."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to calendar</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <p class="eyebrow">2026–2027 school year</p>
+        <h1>School Calendar</h1>
+        <p class="lede">
+          January dates for Overland Trail Middle, Overland Trail Elementary, and
+          Nativity Parish School.
+        </p>
+        <div class="header-controls">
+          <label class="month-picker">
+            <span>Month</span>
+            <select id="month-select" aria-label="Choose month"></select>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <p id="status" class="status" role="status">Loading calendar…</p>
+
+      <section id="hours" class="hours" aria-labelledby="hours-heading" hidden>
+        <h2 id="hours-heading">Regular school hours</h2>
+        <div id="hours-grid" class="hours-grid"></div>
+      </section>
+
+      <section id="key-dates" class="key-dates" aria-labelledby="key-heading" hidden>
+        <h2 id="key-heading">Key dates this month</h2>
+        <ul id="key-list" class="key-list"></ul>
+      </section>
+
+      <section class="toolbar" aria-label="Calendar filters" hidden id="toolbar">
+        <div class="filter-group" role="group" aria-label="Show one school or all schools">
+          <button type="button" class="chip is-active" data-school="all">All schools</button>
+          <button type="button" class="chip chip-middle" data-school="middle">OT Middle</button>
+          <button type="button" class="chip chip-elementary" data-school="elementary">OT Elementary</button>
+          <button type="button" class="chip chip-nativity" data-school="nativity">Nativity</button>
+        </div>
+        <div class="view-group" role="group" aria-label="Calendar view">
+          <button type="button" class="chip is-active" data-view="month" id="view-month">Month</button>
+          <button type="button" class="chip" data-view="list" id="view-list">List</button>
+        </div>
+      </section>
+
+      <section id="legend" class="legend" hidden>
+        <span><i class="swatch swatch-middle"></i> OT Middle</span>
+        <span><i class="swatch swatch-elementary"></i> OT Elementary</span>
+        <span><i class="swatch swatch-nativity"></i> Nativity</span>
+        <span><i class="mark mark-no-school"></i> No school</span>
+        <span><i class="mark mark-first-day"></i> First day back</span>
+        <span><i class="mark mark-early"></i> Early dismissal</span>
+      </section>
+
+      <section id="month-view" class="month-view" hidden aria-labelledby="month-heading">
+        <h2 id="month-heading" class="visually-hidden">Month view</h2>
+        <div class="weekday-row" aria-hidden="true">
+          <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+          <span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
+        <div id="month-grid" class="month-grid"></div>
+        <div id="day-detail" class="day-detail" hidden></div>
+      </section>
+
+      <section id="list-view" class="list-view" hidden aria-labelledby="list-heading">
+        <h2 id="list-heading" class="visually-hidden">List view</h2>
+        <div id="event-list"></div>
+      </section>
+
+      <section id="sources" class="sources" hidden>
+        <h2>Official calendars</h2>
+        <ul id="source-list"></ul>
+        <p class="fine-print">
+          Dates come from public school calendars and school newsletters. Always
+          double-check the school’s official calendar if a plan depends on a date.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Public school dates only. Times are Central Time.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

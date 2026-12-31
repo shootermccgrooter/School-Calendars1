@@ -1,0 +1,545 @@
+{
+  "month": "2027-01",
+  "label": "January 2027",
+  "timezone": "America/Chicago",
+  "school_year": "2026-2027",
+  "schools": [
+    {
+      "id": "middle",
+      "name": "Overland Trail Middle School",
+      "short_name": "OT Middle",
+      "organization": "Blue Valley USD 229",
+      "location": "Overland Park, KS",
+      "calendar_source": "https://www.bluevalleyk12.org/about/calendar",
+      "start_time": "07:50",
+      "end_time": "15:00",
+      "hours_source": "https://www.bluevalleyk12.org/about/calendar",
+      "first_day_back": "2027-01-05",
+      "standard_early_release_time": "10:50"
+    },
+    {
+      "id": "elementary",
+      "name": "Overland Trail Elementary",
+      "short_name": "OT Elementary",
+      "organization": "Blue Valley USD 229",
+      "location": "Overland Park, KS",
+      "calendar_source": "https://www.bluevalleyk12.org/about/calendar",
+      "start_time": "08:40",
+      "end_time": "15:45",
+      "hours_source": "https://ote.bluevalleyk12.org/about-us/calendar",
+      "first_day_back": "2027-01-05",
+      "arrival": "Doors open 8:25 AM",
+      "standard_early_release_time": "11:45"
+    },
+    {
+      "id": "nativity",
+      "name": "Nativity Parish School",
+      "short_name": "Nativity",
+      "organization": "Church of the Nativity, Archdiocese of Kansas City in Kansas",
+      "location": "Leawood, KS",
+      "calendar_source": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "start_time": null,
+      "end_time": "15:25",
+      "hours_source": "https://app.smore.com/n/6nyr1k",
+      "first_day_back": "2027-01-06",
+      "alternate_calendar_source": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf",
+      "arrival": "K\u20138 arrival 7:30\u20138:00 AM",
+      "hours_note": "Students arrive between 7:30 and 8:00 AM. Dismissal is 3:25 PM."
+    }
+  ],
+  "events": [
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-01",
+      "type": "no_school",
+      "title": "Winter Break / New Year's Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-01",
+      "type": "no_school",
+      "title": "Winter Break / New Year's Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-01",
+      "type": "no_school",
+      "title": "Christmas Break / New Year's Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-02",
+      "type": "no_school",
+      "title": "Christmas Break (weekend)",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-03",
+      "type": "no_school",
+      "title": "Christmas Break (weekend)",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-03",
+      "type": "event",
+      "title": "8th Grade Confirmation Retreat at Avila University",
+      "start_time": "08:45",
+      "end_time": "15:30",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "source_note": "School newsletter",
+      "alternate_source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf",
+      "uncertain": true,
+      "note": "Sources disagree on the finish time: a school message lists pickup at 3:30 PM at Avila University; the detailed school calendar lists 8:45 AM\u20135:00 PM."
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-04",
+      "type": "no_school",
+      "title": "Professional Learning",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-04",
+      "type": "no_school",
+      "title": "Professional Learning",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-04",
+      "type": "no_school",
+      "title": "Christmas Break; Teacher Inservice",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-05",
+      "type": "first_day_back",
+      "title": "School Resumes",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-05",
+      "type": "first_day_back",
+      "title": "School Resumes",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-05",
+      "type": "event",
+      "title": "Beginning of third quarter/second semester; boys basketball and girls wrestling seasons begin",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-05",
+      "type": "no_school",
+      "title": "Christmas Break; Teacher Inservice",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-06",
+      "type": "first_day_back",
+      "title": "Classes Resume",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "corroborating_source_url": "https://app.smore.com/n/j6me4"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-06",
+      "type": "event",
+      "title": "Quarter grades viewable on ParentVue",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-07",
+      "type": "event",
+      "title": "Q2 report cards sent home (K\u20132); online (3\u20138)",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://app.smore.com/n/j6me4",
+      "alternate_source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-07",
+      "type": "event",
+      "title": "BV North enrollment night for current 8th grade students",
+      "start_time": "17:30",
+      "end_time": "19:30",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-08",
+      "type": "event",
+      "title": "Cougar Assembly, Quarter 2: Be Respectful",
+      "start_time": "09:00",
+      "end_time": "09:30",
+      "source_url": "https://ote.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-08",
+      "type": "event",
+      "title": "All School Mass (prepared by 6th grade)",
+      "start_time": "08:15",
+      "end_time": null,
+      "source_url": "https://app.smore.com/n/j6me4"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-11",
+      "type": "event",
+      "title": "Optional after-school Study Skills begins (Mondays and Thursdays)",
+      "start_time": "15:30",
+      "end_time": "16:30",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-12",
+      "type": "early_release",
+      "title": "Early dismissal \u2013 School of Faith (K\u20138)",
+      "start_time": null,
+      "end_time": "14:00",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-12",
+      "type": "event",
+      "title": "2nd Grade Parent/Child First Communion Meeting",
+      "start_time": "18:00",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-13",
+      "type": "event",
+      "title": "PTO Meeting, Magi/Shepherd Room",
+      "start_time": "08:10",
+      "end_time": "09:00",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "source_note": "School newsletter",
+      "alternate_source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-13",
+      "type": "event",
+      "title": "January Restaurant Night at Chipotle, 7040 W. 135th St.",
+      "start_time": "16:00",
+      "end_time": "20:00",
+      "source_url": "https://ote.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-14",
+      "type": "event",
+      "title": "Spelling Bee",
+      "start_time": "08:30",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-14",
+      "type": "event",
+      "title": "Adoration by class signup",
+      "start_time": "09:30",
+      "end_time": "15:15",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-14",
+      "type": "event",
+      "title": "Boys Basketball: Aubry Bend MS vs Overland Trail MS (A1), OTMS Gym",
+      "start_time": "15:25",
+      "end_time": "16:25",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-14",
+      "type": "event",
+      "title": "Boys Basketball: Aubry Bend MS vs Overland Trail MS (A2), OTMS Gym",
+      "start_time": "16:25",
+      "end_time": "17:25",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-14",
+      "type": "event",
+      "title": "BV Well Screen Sanity Parent Night, Hilltop Conference Center",
+      "start_time": "18:00",
+      "end_time": "19:30",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-14",
+      "type": "event",
+      "title": "BV Well Screen Sanity Parent Night, Hilltop Conference Center",
+      "start_time": "18:00",
+      "end_time": "19:30",
+      "source_url": "https://ote.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-15",
+      "type": "event",
+      "title": "All School Mass",
+      "start_time": "08:15",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-15",
+      "type": "event",
+      "title": "Faith Families: Gratitude in Action",
+      "start_time": "09:30",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf",
+      "alternate_source_url": "https://nativityparishschool.com/faith26"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-15",
+      "type": "event",
+      "title": "Helping Hands elective field trip to Wayside Waifs",
+      "start_time": "13:30",
+      "end_time": "15:25",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-15",
+      "type": "event",
+      "title": "January Skate Party, Skate City Overland Park",
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "source_url": "https://ote.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-18",
+      "type": "no_school",
+      "title": "Martin Luther King Jr. Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-18",
+      "type": "no_school",
+      "title": "Martin Luther King Jr. Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-18",
+      "type": "no_school",
+      "title": "Martin Luther King Jr. Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-18",
+      "type": "event",
+      "title": "Optional Blue Valley North Dance Clinic (registration by Jan 8 for guaranteed T-shirt)",
+      "start_time": "13:00",
+      "end_time": "16:00",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-19",
+      "type": "event",
+      "title": "Staff Collaboration Meetings",
+      "start_time": "15:40",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf",
+      "note": "Staff meeting; the calendar does not list a change to student hours."
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-20",
+      "type": "event",
+      "title": "Boys Basketball: Overland Trail MS vs Wolf Springs MS (A1), Wolf Springs MS",
+      "start_time": "15:25",
+      "end_time": "16:25",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-20",
+      "type": "event",
+      "title": "Girls Wrestling: District Meet 1 (7th Grade), Aubry Bend MS",
+      "start_time": "15:25",
+      "end_time": "17:25",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-20",
+      "type": "event",
+      "title": "Boys Basketball: Overland Trail MS vs Wolf Springs MS (A2), Wolf Springs MS",
+      "start_time": "16:25",
+      "end_time": "17:25",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Overland Trail Middle School",
+      "date": "2027-01-21",
+      "type": "event",
+      "title": "Boys Basketball: Pleasant Ridge MS vs Overland Trail MS (A1), OTMS Gym",
+      "start_time": "15:25",
+      "end_time": "16:25",
+      "source_url": "https://otm.bluevalleyk12.org/about-us/calendar"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-21",
+      "type": "event",
+      "title": "Spirit Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-22",
+      "type": "event",
+      "title": "All School Mass",
+      "start_time": "08:15",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-22",
+      "type": "event",
+      "title": "Pizza Lunch",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-26",
+      "type": "event",
+      "title": "Major Saver Campaign begins (through Feb 11)",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://ote.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter",
+      "end_date": "2027-02-11"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-28",
+      "type": "event",
+      "title": "Blue Valley North instrument try-it night for 5th graders",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://ote.bluevalleyk12.org/about-us/calendar",
+      "source_note": "School newsletter"
+    },
+    {
+      "school": "Overland Trail Elementary",
+      "date": "2027-01-29",
+      "type": "no_school",
+      "title": "Teacher Professional Collaboration (K\u20135 only)",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.bluevalleyk12.org/about/calendar"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-29",
+      "type": "event",
+      "title": "All School Mass",
+      "start_time": "08:15",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-31",
+      "type": "event",
+      "title": "Catholic Schools Week begins (Jan 31\u2013Feb 6); Catholic Schools Week Mass",
+      "start_time": "09:00",
+      "end_time": null,
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20one%20page.pdf",
+      "alternate_source_url": "https://www.ncea.org/csw/CSW/Catholic_Schools_Week.aspx",
+      "end_date": "2027-02-06"
+    },
+    {
+      "school": "Nativity Parish School",
+      "date": "2027-01-31",
+      "type": "event",
+      "title": "Catholic Schools Week Open House & Art Fair",
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    }
+  ]
+}
