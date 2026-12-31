@@ -1,14 +1,16 @@
 # School Calendar
 
-This is a simple website that shows January 2027 school dates for three schools:
+This is a simple website that shows January 2027 school dates for five schools:
 
 - Overland Trail Middle School (Blue Valley USD 229, Overland Park, KS)
 - Overland Trail Elementary (Blue Valley USD 229, Overland Park, KS)
 - Nativity Parish School (Leawood, KS)
+- Louisburg Middle School (Louisburg USD 416, Louisburg, KS)
+- Broadmoor Elementary (Louisburg USD 416, Louisburg, KS)
 
 The page is plain HTML, CSS, and JavaScript. There is no build step. You can open it with GitHub Pages, which is free for a public repository.
 
-The live site address, after GitHub Pages is turned on, will be:
+The live site address is:
 
 `https://shootermccgrooter.github.io/School-Calendars1/`
 
@@ -59,7 +61,7 @@ Keep only public school information in these files. Do not add private email lin
 
 ## How to turn on GitHub Pages
 
-GitHub Pages is not on yet for this repository. After this first calendar is merged into `main`:
+GitHub Pages publishes this site from the `main` branch. If the website link ever stops working:
 
 1. Open the repository on GitHub.
 2. Click **Settings**.

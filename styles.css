@@ -11,6 +11,10 @@
   --elementary-soft: #f8e4d6;
   --nativity: #2f6b4f;
   --nativity-soft: #dceadf;
+  --lms: #6d4c9f;
+  --lms-soft: #ebe3f6;
+  --broadmoor: #1d4e89;
+  --broadmoor-soft: #dce7f5;
   --no-school: #b42318;
   --no-school-soft: #f8d9d4;
   --first-day: #1b7a4e;
@@ -135,7 +139,7 @@ h2 {
 
 .hours-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 0.75rem;
 }
 
@@ -150,6 +154,8 @@ h2 {
 .hour-card.middle { border-top-color: var(--middle); }
 .hour-card.elementary { border-top-color: var(--elementary); }
 .hour-card.nativity { border-top-color: var(--nativity); }
+.hour-card.lms { border-top-color: var(--lms); }
+.hour-card.broadmoor { border-top-color: var(--broadmoor); }
 
 .hour-card h3 {
   margin: 0 0 0.2rem;
@@ -229,6 +235,8 @@ h2 {
 .chip-middle.is-active { background: var(--middle); border-color: var(--middle); }
 .chip-elementary.is-active { background: var(--elementary); border-color: var(--elementary); }
 .chip-nativity.is-active { background: var(--nativity); border-color: var(--nativity); }
+.chip-lms.is-active { background: var(--lms); border-color: var(--lms); }
+.chip-broadmoor.is-active { background: var(--broadmoor); border-color: var(--broadmoor); }
 
 .legend {
   display: flex;
@@ -255,6 +263,8 @@ h2 {
 .swatch-middle { background: var(--middle); }
 .swatch-elementary { background: var(--elementary); }
 .swatch-nativity { background: var(--nativity); }
+.swatch-lms { background: var(--lms); }
+.swatch-broadmoor { background: var(--broadmoor); }
 .mark-no-school { background: var(--no-school); border-radius: 2px; }
 .mark-first-day { background: var(--first-day); border-radius: 2px; }
 .mark-early { background: var(--early); border-radius: 2px; }
@@ -354,6 +364,8 @@ h2 {
 .dot.middle { background: var(--middle); }
 .dot.elementary { background: var(--elementary); }
 .dot.nativity { background: var(--nativity); }
+.dot.lms { background: var(--lms); }
+.dot.broadmoor { background: var(--broadmoor); }
 
 .day-titles {
   margin: 0.3rem 0 0;
@@ -406,6 +418,8 @@ h2 {
 .pill.middle { background: var(--middle); }
 .pill.elementary { background: var(--elementary); }
 .pill.nativity { background: var(--nativity); }
+.pill.lms { background: var(--lms); }
+.pill.broadmoor { background: var(--broadmoor); }
 .pill.type-no_school { background: var(--no-school); }
 .pill.type-first_day_back { background: var(--first-day); }
 .pill.type-early_release { background: var(--early); }
@@ -440,9 +454,18 @@ h2 {
   margin-bottom: 0.55rem;
 }
 
-.sources ul {
+.sources ul,
+.notes ul {
   margin: 0;
   padding-left: 1.1rem;
+}
+
+.notes {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--shadow);
 }
 
 .fine-print,

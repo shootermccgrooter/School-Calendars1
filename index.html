@@ -6,7 +6,7 @@
     <title>School Calendar · January 2027</title>
     <meta
       name="description"
-      content="January 2027 school calendar for Overland Trail Middle, Overland Trail Elementary, and Nativity Parish School."
+      content="January 2027 school calendar for Overland Trail Middle, Overland Trail Elementary, Nativity Parish School, Louisburg Middle School, and Broadmoor Elementary."
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -18,8 +18,8 @@
         <p class="eyebrow">2026–2027 school year</p>
         <h1>School Calendar</h1>
         <p class="lede">
-          January dates for Overland Trail Middle, Overland Trail Elementary, and
-          Nativity Parish School.
+          January dates for Overland Trail Middle, Overland Trail Elementary,
+          Nativity Parish School, Louisburg Middle School, and Broadmoor Elementary.
         </p>
         <div class="header-controls">
           <label class="month-picker">
@@ -44,11 +44,8 @@
       </section>
 
       <section class="toolbar" aria-label="Calendar filters" hidden id="toolbar">
-        <div class="filter-group" role="group" aria-label="Show one school or all schools">
+        <div class="filter-group" id="filter-group" role="group" aria-label="Show one school or all schools">
           <button type="button" class="chip is-active" data-school="all">All schools</button>
-          <button type="button" class="chip chip-middle" data-school="middle">OT Middle</button>
-          <button type="button" class="chip chip-elementary" data-school="elementary">OT Elementary</button>
-          <button type="button" class="chip chip-nativity" data-school="nativity">Nativity</button>
         </div>
         <div class="view-group" role="group" aria-label="Calendar view">
           <button type="button" class="chip is-active" data-view="month" id="view-month">Month</button>
@@ -57,12 +54,14 @@
       </section>
 
       <section id="legend" class="legend" hidden>
-        <span><i class="swatch swatch-middle"></i> OT Middle</span>
-        <span><i class="swatch swatch-elementary"></i> OT Elementary</span>
-        <span><i class="swatch swatch-nativity"></i> Nativity</span>
         <span><i class="mark mark-no-school"></i> No school</span>
         <span><i class="mark mark-first-day"></i> First day back</span>
         <span><i class="mark mark-early"></i> Early dismissal</span>
+      </section>
+
+      <section id="notes" class="notes" hidden>
+        <h2>Notes</h2>
+        <ul id="notes-list"></ul>
       </section>
 
       <section id="month-view" class="month-view" hidden aria-labelledby="month-heading">
