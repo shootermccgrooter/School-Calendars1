@@ -45,6 +45,32 @@
       "alternate_calendar_source": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf",
       "arrival": "K\u20138 arrival 7:30\u20138:00 AM",
       "hours_note": "Students arrive between 7:30 and 8:00 AM. Dismissal is 3:25 PM."
+    },
+    {
+      "id": "lms",
+      "name": "Louisburg Middle School",
+      "short_name": "Louisburg MS",
+      "organization": "Louisburg USD 416",
+      "location": "Louisburg, KS",
+      "calendar_source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "start_time": "08:00",
+      "end_time": "15:05",
+      "hours_source": "https://www.usd416.org/o/louisburg-middle/",
+      "first_day_back": "2027-01-05",
+      "alternate_calendar_source": "https://www.usd416.org/article/2591994/"
+    },
+    {
+      "id": "broadmoor",
+      "name": "Broadmoor Elementary",
+      "short_name": "Broadmoor",
+      "organization": "Louisburg USD 416",
+      "location": "Louisburg, KS",
+      "calendar_source": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "start_time": "08:00",
+      "end_time": "15:05",
+      "hours_source": "https://www.usd416.org/o/broadmoor-elem/",
+      "first_day_back": "2027-01-05",
+      "alternate_calendar_source": "https://www.usd416.org/article/2591994/"
     }
   ],
   "events": [
@@ -540,6 +566,134 @@
       "start_time": "10:00",
       "end_time": "11:00",
       "source_url": "https://kcnativity.eduk12.net/school/26-27%20Calendar.pdf"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-01",
+      "type": "no_school",
+      "title": "Winter Recess",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-04",
+      "type": "no_school",
+      "title": "No School; Teacher Workday",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "alternate_source_url": "https://www.usd416.org/o/louisburg-middle/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-05",
+      "type": "first_day_back",
+      "title": "School Resumes",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "alternate_source_url": "https://www.usd416.org/article/2591994/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-18",
+      "type": "no_school",
+      "title": "No School; MLK, Jr. Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "alternate_source_url": "https://www.usd416.org/o/louisburg-middle/"
+    },
+    {
+      "school": "Broadmoor Elementary",
+      "date": "2027-01-01",
+      "type": "no_school",
+      "title": "Winter Recess",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf"
+    },
+    {
+      "school": "Broadmoor Elementary",
+      "date": "2027-01-04",
+      "type": "no_school",
+      "title": "No School; Teacher Workday",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "alternate_source_url": "https://www.usd416.org/o/broadmoor-elem/"
+    },
+    {
+      "school": "Broadmoor Elementary",
+      "date": "2027-01-05",
+      "type": "first_day_back",
+      "title": "School Resumes",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "alternate_source_url": "https://app.smore.com/n/e1upn"
+    },
+    {
+      "school": "Broadmoor Elementary",
+      "date": "2027-01-18",
+      "type": "no_school",
+      "title": "No School; MLK, Jr. Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2972/Usd_416/22b52d65-6ce6-4a08-be7f-9413438d1b4f/2026-2027-BoE-Approved-Calendar.pdf",
+      "alternate_source_url": "https://www.usd416.org/o/broadmoor-elem/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-05",
+      "type": "event",
+      "title": "Scholars Bowl practice",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.usd416.org/o/louisburg-middle/page/athletics/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-07",
+      "type": "event",
+      "title": "Winter Picture Day",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.usd416.org/o/louisburg-middle/page/athletics/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-12",
+      "type": "event",
+      "title": "Scholars Bowl practice",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.usd416.org/o/louisburg-middle/page/athletics/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-19",
+      "type": "event",
+      "title": "Scholars Bowl practice",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.usd416.org/o/louisburg-middle/page/athletics/"
+    },
+    {
+      "school": "Louisburg Middle School",
+      "date": "2027-01-26",
+      "type": "event",
+      "title": "Scholars Bowl practice",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "https://www.usd416.org/o/louisburg-middle/page/athletics/"
     }
+  ],
+  "notes": [
+    "Louisburg USD 416 January dates come from the board-approved 2026-2027 district calendar. No January early dismissal or late start is listed for Louisburg Middle School or Broadmoor Elementary.",
+    "The Louisburg Middle School and Broadmoor Elementary event calendars were showing December 2026 when checked. January sports schedules and other building events that were not on an official school page were left off.",
+    "A Broadmoor live-feed post mentioned an upcoming January event without a confirmed date, so that item was left off."
   ]
 }

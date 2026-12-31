@@ -1,9 +1,3 @@
-const SCHOOLS = {
-  "Overland Trail Middle School": { id: "middle", short: "OT Middle" },
-  "Overland Trail Elementary": { id: "elementary", short: "OT Elementary" },
-  "Nativity Parish School": { id: "nativity", short: "Nativity" },
-};
-
 const KEY_TYPES = {
   no_school: "No school",
   first_day_back: "First day back",
@@ -39,10 +33,16 @@ const els = {
   eventList: document.getElementById("event-list"),
   sources: document.getElementById("sources"),
   sourceList: document.getElementById("source-list"),
+  filterGroup: document.getElementById("filter-group"),
+  legend: document.getElementById("legend"),
+  notes: document.getElementById("notes"),
+  notesList: document.getElementById("notes-list"),
 };
 
 function schoolInfo(name) {
-  return SCHOOLS[name] || { id: "other", short: name };
+  const school = (state.data?.schools || []).find((item) => item.name === name);
+  if (!school) return { id: "other", short: name };
+  return { id: school.id, short: school.short_name || school.name };
 }
 
 function escapeHtml(value) {
@@ -128,6 +128,38 @@ function hoursText(school) {
     main,
     extra: school.arrival || "",
   };
+}
+
+function renderFilters() {
+  const buttons = [
+    `<button type="button" class="chip${state.school === "all" ? " is-active" : ""}" data-school="all">All schools</button>`,
+    ...state.data.schools.map((school) => {
+      const active = state.school === school.id ? " is-active" : "";
+      return `<button type="button" class="chip chip-${school.id}${active}" data-school="${escapeHtml(school.id)}">${escapeHtml(school.short_name || school.name)}</button>`;
+    }),
+  ];
+  els.filterGroup.innerHTML = buttons.join("");
+}
+
+function renderLegend() {
+  const schools = state.data.schools
+    .map(
+      (school) =>
+        `<span><i class="swatch swatch-${escapeHtml(school.id)}"></i> ${escapeHtml(school.short_name || school.name)}</span>`
+    )
+    .join("");
+  els.legend.innerHTML = `
+    ${schools}
+    <span><i class="mark mark-no-school"></i> No school</span>
+    <span><i class="mark mark-first-day"></i> First day back</span>
+    <span><i class="mark mark-early"></i> Early dismissal</span>
+  `;
+}
+
+function renderNotes() {
+  const notes = state.data.notes || [];
+  els.notes.hidden = notes.length === 0;
+  els.notesList.innerHTML = notes.map((note) => `<li>${escapeHtml(note)}</li>`).join("");
 }
 
 function renderHours() {
@@ -342,8 +374,11 @@ function setView(view) {
 function render() {
   if (!state.data) return;
   document.title = `School Calendar · ${state.data.label}`;
+  renderFilters();
+  renderLegend();
   renderHours();
   renderKeyDates();
+  renderNotes();
   renderMonth();
   renderList();
   renderSources();
@@ -354,6 +389,7 @@ function render() {
   els.toolbar.hidden = false;
   els.legend.hidden = false;
   els.sources.hidden = false;
+  if (!(state.data.notes || []).length) els.notes.hidden = true;
 }
 
 async function loadMonth(monthId) {
@@ -392,14 +428,11 @@ els.monthSelect.addEventListener("change", () => {
   });
 });
 
-document.querySelectorAll("[data-school]").forEach((button) => {
-  button.addEventListener("click", () => {
-    state.school = button.dataset.school;
-    document.querySelectorAll("[data-school]").forEach((chip) => {
-      chip.classList.toggle("is-active", chip === button);
-    });
-    render();
-  });
+els.filterGroup.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-school]");
+  if (!button) return;
+  state.school = button.dataset.school;
+  render();
 });
 
 document.querySelectorAll("[data-view]").forEach((button) => {
