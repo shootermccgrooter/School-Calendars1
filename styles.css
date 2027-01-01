@@ -21,6 +21,10 @@
   --first-day-soft: #d7f0e2;
   --early: #b45309;
   --early-soft: #fde8c8;
+  --test: #9f1239;
+  --project: #6d28d9;
+  --assignment: #1d4ed8;
+  --reading: #0f766e;
   --radius: 16px;
 }
 
@@ -452,6 +456,119 @@ h2 {
   gap: 0.5rem;
   align-items: baseline;
   margin-bottom: 0.55rem;
+}
+
+.schoolwork,
+.kid-week,
+.kid-routines {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.schoolwork {
+  margin-top: 1.15rem;
+}
+
+.schoolwork-head p,
+.week-nav p,
+.empty-state {
+  color: var(--muted);
+}
+
+.schoolwork-head p {
+  margin: 0.2rem 0 0.8rem;
+}
+
+.week-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0.8rem 0;
+}
+
+.week-nav p {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.work-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-bottom: 0.8rem;
+}
+
+.work-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.work-mark {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.work-test { background: var(--test); }
+.work-project { background: var(--project); }
+.work-assignment { background: var(--assignment); }
+.work-reading { background: var(--reading); }
+
+.kid-week,
+.kid-routines {
+  margin-top: 0.75rem;
+}
+
+.kid-week h3,
+.kid-routines h3 {
+  margin: 0 0 0.55rem;
+}
+
+.work-item {
+  border-top: 1px solid var(--line);
+  padding: 0.65rem 0 0.15rem;
+}
+
+.work-item:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.pill.initials {
+  background: #1d3144;
+}
+
+.pill.work-test { background: var(--test); }
+.pill.work-project { background: var(--project); }
+.pill.work-assignment { background: var(--assignment); }
+.pill.work-reading { background: var(--reading); }
+.pill.work-other { background: #57534e; }
+
+.routine-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.routine-list li {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  padding: 0.4rem 0;
+}
+
+.routine-list label {
+  cursor: pointer;
 }
 
 .sources ul,

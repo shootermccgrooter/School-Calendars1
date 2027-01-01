@@ -79,6 +79,27 @@
         <div id="event-list"></div>
       </section>
 
+      <section id="schoolwork" class="schoolwork" hidden>
+        <div class="schoolwork-head">
+          <h2>Schoolwork</h2>
+          <p>Assignments, tests, quizzes, projects, and reading, labeled by initials.</p>
+        </div>
+        <div class="filter-group" id="kid-filter" role="group" aria-label="Show one student or all students"></div>
+        <div class="week-nav">
+          <button type="button" class="chip" id="week-prev">Previous week</button>
+          <p id="week-label"></p>
+          <button type="button" class="chip" id="week-next">Next week</button>
+        </div>
+        <div class="work-legend" aria-label="Schoolwork types">
+          <span><i class="work-mark work-test"></i> Test or quiz</span>
+          <span><i class="work-mark work-project"></i> Project</span>
+          <span><i class="work-mark work-assignment"></i> Assignment</span>
+          <span><i class="work-mark work-reading"></i> Reading</span>
+        </div>
+        <div id="week-view"></div>
+        <div id="routine-view"></div>
+      </section>
+
       <section id="sources" class="sources" hidden>
         <h2>Official calendars</h2>
         <ul id="source-list"></ul>
@@ -91,7 +112,7 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <p>Public school dates only. Times are Central Time.</p>
+        <p>Public school dates and schoolwork labeled by initials only. Times are Central Time.</p>
       </div>
     </footer>
 

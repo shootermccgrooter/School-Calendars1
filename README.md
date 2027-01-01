@@ -24,6 +24,7 @@ School-Calendars1/
   data/
     months.json       The list of months the page can show
     jan-2027.json     January 2027 events, hours, and source links
+    assignments.json  Weekly schoolwork, labeled by initials only
   README.md           This guide
   .nojekyll           Tells GitHub Pages to publish the files as-is
 ```
@@ -58,6 +59,21 @@ Each event needs a school name, a date (`YYYY-MM-DD`), a type, and a title. Usef
 - `event`
 
 Keep only public school information in these files. Do not add private email links, student names, or other personal details.
+
+## How to update schoolwork
+
+Schoolwork lives in one file: `data/assignments.json`. The page labels each item with initials only.
+
+To refresh it for a new week:
+
+1. Replace `data/assignments.json` with the new file.
+2. Keep the same shape: a `kids` list and an `items` list.
+3. Use initials only, such as `T.A.`. Do not put full names in this file or on the page.
+4. Use `unknown` for an item that belongs to the whole school.
+5. Leave out email subjects and other private notes.
+6. Save, commit, and push. After the change is on `main`, GitHub Pages updates the site.
+
+Useful item types are `assignment`, `test`, `quiz`, `project`, `reading`, and `other`. A dated item needs a `date` like `2027-01-15`. A routine uses `"recurring": "daily"` or `"recurring": "weekly"` and can leave `date` empty.
 
 ## How to turn on GitHub Pages
 
