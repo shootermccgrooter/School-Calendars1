@@ -1,0 +1,80 @@
+{
+  "updated": "2027-01-01",
+  "kids": [
+    { "initials": "Fi.A.", "school": "Nativity Parish School" },
+    { "initials": "Fa.A.", "school": "Nativity Parish School" },
+    { "initials": "C.", "school": "Overland Trail Middle School" },
+    { "initials": "S.A.", "school": "Overland Trail Elementary" },
+    { "initials": "T.A.", "school": "Overland Trail Elementary" },
+    { "initials": "A.V.", "school": "Louisburg Middle School" },
+    { "initials": "N.V.", "school": "Broadmoor Elementary" }
+  ],
+  "items": [
+    {
+      "id": "nativity-spelling-bee",
+      "initials": "unknown",
+      "school": "Nativity Parish School",
+      "type": "other",
+      "title": "Spelling bee",
+      "date": "2027-01-14",
+      "date_note": "8:30 AM. The school-wide newsletter does not say which grades participate.",
+      "recurring": null,
+      "subject": "Spelling"
+    },
+    {
+      "id": "ta-battle-of-the-books",
+      "initials": "T.A.",
+      "school": "Overland Trail Elementary",
+      "type": "reading",
+      "title": "Battle of the Books: A Place at the Table",
+      "date": "2027-01-15",
+      "date_note": "5th grade reading for Friday, January 15. Small groups meet in the library during lunch. Participation is not confirmed.",
+      "recurring": null,
+      "subject": "Reading"
+    },
+    {
+      "id": "ta-wax-museum",
+      "initials": "T.A.",
+      "school": "Overland Trail Elementary",
+      "type": "project",
+      "title": "5th grade wax museum",
+      "date": "2027-02-25",
+      "date_note": "Listed as a 5th grade wax museum. No separate preparation or submission deadline was given.",
+      "recurring": null,
+      "subject": "Unspecified"
+    },
+    {
+      "id": "sa-red-folder",
+      "initials": "S.A.",
+      "school": "Overland Trail Elementary",
+      "type": "other",
+      "title": "Check, empty, and return red folder",
+      "date": null,
+      "date_note": "Check, empty, and return the red folder each night.",
+      "recurring": "daily",
+      "subject": "General"
+    },
+    {
+      "id": "sa-friday-folder",
+      "initials": "S.A.",
+      "school": "Overland Trail Elementary",
+      "type": "other",
+      "title": "Return Friday folder after the weekend",
+      "date": null,
+      "date_note": "Return the Friday folder after the weekend. A specific return day was not named.",
+      "recurring": "weekly",
+      "subject": "General"
+    },
+    {
+      "id": "sa-read-together",
+      "initials": "S.A.",
+      "school": "Overland Trail Elementary",
+      "type": "reading",
+      "title": "Read books together",
+      "date": null,
+      "date_note": "Read books together daily. No January due date was given.",
+      "recurring": "daily",
+      "subject": "Reading"
+    }
+  ]
+}
